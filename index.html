@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ma boutique </title>
+    <link rel="icon" type="image/svg+xml" href="shopping-cart.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Ma boutique</a>
+     
+        <button class="menu" aria-label="Ouvrir le menu">☰</button>
+        <nav>
+            <a href="index.html">Accueil </a>
+            <a href="apropos.html">A propos </a>
+            <a href="contact.html">Contact </a>
+        </nav>
+    </header>
+
+    <main>
+    <section class="acceuil">
+        
+          <h1>Bienvenue sur MaBoutique</h1>
+        <p>Sacs, chaussures, robes et accessoires — une sélection pensée pour toi. </p>
+
+    </section>
+
+
+    <section class="propos">
+        <h2> A propos</h2>
+        <p>
+         Je m'appelle Diva, étudiante en informatique. Je construis ce site
+    pour apprendre le développement web et présenter mes projets au fil
+    de mon apprentissage.
+        </p>
+    </section>
+
+    <section class="produits">
+        <h2>Nos produits</h2>
+
+        <div class="liste">
+        <div class="card">
+            <img src="sacentoile.jpg" alt="Sac en toile">
+            <h3>Sac en toile</h3>
+            <P>Chic sac pour les petites soties</P>
+            <p class="prix">14,50 €</p>
+            <button class="btn">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="bougie.jpg" alt="Bougie">
+            <h3>Bougie parfumée</h3>
+            <P>Pour un sommeil paisible et profond</P>
+            <p class="prix">10,50 €</p>
+            <button class="btn">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="chaussures.jpg" alt="airforce">
+            <h3>Air force</h3>
+            <P>Pour tous tes déplacements</P>
+            <p class="prix">20,50 €</p>
+            <button class="btn">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="robe.webp" alt="robe">
+            <h3>Robe moulante</h3>
+            <P>Montre ta vrai beauté</P>
+            <p class="prix">18,50 €</p>
+            <button class="btn">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="cuir.jpg" alt="sacencuir">
+            <h3>Sac en cuir</h3>
+            <P> Hyper résistant</P>
+            <p class="prix">22,50 €</p>
+            <button class="btn">Ajouter au panier</button>
+        </div>
+
+        <div class="card">
+            <img src="vent.jpg" alt="image">
+            <h3>Mini ventilateur</h3>
+            <P>Dis stop à la transpiration</P>
+            <p class="prix">9,50 €</p>
+            <button class="btn">Ajouter au panier</button>
+        </div>
+        
+        </div>
+    </section>
+    
+        <section class="contact">
+  <h2>Contactez-nous</h2>
+
+  <form id="formulaire" novalidate>
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" required></textarea>
+
+    <p id="erreur"></p>
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+    
+    </main>
+
+    <footer>
+
+        <p> &copy; 2026 MaBoutique. Tous droits réservés</p>
+        <nav>
+            <a href="index.html">Accueil </a>
+            <a href="apropos.html">A propos </a>
+            <a href="contact.html">Contact </a>
+        </nav>
+
+        <div class="info">
+            <p>Email : diva@maboutique.fr</p>
+            <p>Telephone : 06 12 44 78</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
